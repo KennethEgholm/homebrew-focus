@@ -1,6 +1,6 @@
 cask "focus-menu-bar-timer" do
-  version "1.2"
-  sha256 "aec3491025ba8348f3cd87d18742c31ecdb862d283c653e1430f4729ed5453fb"
+  version "1.3"
+  sha256 "de171ae731a58ed58c926ab4b3178406c2ed0c8215efb633e8e06b0288b76aa8"
 
   url "https://github.com/KennethEgholm/focus-app/releases/download/v#{version}/Focus-#{version}.zip"
   name "Focus – Menu Bar Timer"
